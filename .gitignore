@@ -1,0 +1,10 @@
+# Gatsby
+.cache/
+public/
+# Node
+node_modules/
+# Python
+__pycache__/
+*.pyc
+# OS
+.DS_Store
